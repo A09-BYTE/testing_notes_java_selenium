@@ -1,0 +1,4 @@
+#Remove duplicates using set
+p = [1, 2, 2, 3, 4, 4, 5,5,5,6,6,6]
+r = list(set(p))
+print(r)
