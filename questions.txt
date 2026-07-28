@@ -1,0 +1,66 @@
+Conditional Statement in Python :-
+1. if statement:-
+syntax:-
+if(condition):
+     statement1
+
+2. if....else statement:-
+syntax:-
+if(condition):
+    statement1
+else:
+    statement2
+
+3. Ternary Operator Statement:-
+    [Python Not Supported]
+Syntax:-
+
+(condition) ? True : False;  
+[This Syntax not Supported in Python]
+
+Assignments of using only if statement :-
+   
+1. Enter any 3 nos. at run time & find out largest no.?
+using only if statement? without using any logical operator?
+
+2. Enter any 3 sides of triangle at run time & find out this 
+triangle is Equilateral or Scalene or Isoselese? using only
+if statement?
+
+3. Enter any character at run time & find out this character 
+is Capital Letter or Small Letter or Number or Special Symbol?
+using only if statement?
+
+Assignment of using Only if....else statement:-
+
+4. Enter any no. at run time & find out this no. is even no.
+or odd no.? using only if...else  statement?
+
+5. Enter any year at run time & find out this year is Leap Year
+or Not Leap Year? using only if...else  statement?
+
+6. Enter any alpahbet at run time & create reverse case program? using only if...else  statement? i.e. capital to
+small letter & vice..versa......
+
+7. Enter any basic salary at run time & find out da, hra, ta
+& net salary?
+
+if basic salary>35000 then
+da=10% of basic salary
+hra=20% of basic salary
+ta=5% of basic salary
+else:
+da=5% of basic salary
+hra=10% of basic salary
+ta=2% of basic salary
+then find out net salary?
+
+8. Enter any temp. at run time & if temp. in Celcius then converts into Fahrenheit & vice...versa? using only if...else  statement?
+
+Assignments using Ternary Operator Statement:-
+
+9. Enter any no. at run time & find out this no. is even no.
+or odd no.? using only Ternary Operator statement?
+
+10. Enter any year at run time & find out this year is Leap Year
+or Not Leap Year? using only Ternary Operator  statement?
